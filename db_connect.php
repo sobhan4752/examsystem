@@ -5,9 +5,9 @@
 if (!function_exists('get_db_connection')) {
     function get_db_connection() {
         $servername = "localhost";
-        $username = "xsmdyryt_fa3";
-        $password = "F]T[TJyWpWqdeXES";
-        $dbname = "xsmdyryt_fa6";
+        $username = "";
+        $password = "";
+        $dbname = "";
 
         $conn = new mysqli($servername, $username, $password, $dbname);
         if ($conn->connect_error) {
