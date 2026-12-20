@@ -4,9 +4,9 @@ session_start();
 
 // اطلاعات اتصال به دیتابیس
 $servername = "localhost";
-$username = "xsmdyryt_fa3";
-$password = "F]T[TJyWpWqdeXES";
-$dbname = "xsmdyryt_fa6";
+$username = "";
+$password = "";
+$dbname = "";
 
 // ایجاد اتصال
 $conn = new mysqli($servername, $username, $password);
