@@ -1,9 +1,9 @@
 <?php
 // اطلاعات دیتابیس
 define('DB_HOST', 'localhost');
-define('DB_USERNAME', 'xsmdyryt_fa3');
-define('DB_PASSWORD', 'F]T[TJyWpWqdeXES');
-define('DB_NAME', 'xsmdyryt_fa6');
+define('DB_USERNAME', '');
+define('DB_PASSWORD', '');
+define('DB_NAME', '');
 define('DB_CHARSET', 'utf8mb4');
 
 // تنظیمات سیستم
